@@ -1,0 +1,45 @@
+# textdomain: rb_xfarming
+
+Carrot=
+Carrot Seed=
+Corn=
+Corn Seed=
+Melon=
+Melon Seed=
+Melon slice=
+Pineapple=
+Pineapple Seed=
+Potato=
+Potato Seed=
+Potato Baked=
+Pumpkin=
+Pumpkin Seed=
+Pumpkin Slice=
+Pumpkin Baked=
+Strawberry=
+Strawberry Seed=
+Sunflower=
+Sunflower Seed=
+Sunflower Oil=
+Tomato=
+Tomato Seed=
+
+Watering Can Full=
+Watering Can Empty=
+Sprinkler=
+Bowl=
+
+Sugar=
+Cookie=
+
+Use to moisten the soil=
+
+Many corns=
+Collect 100 corns=
+Cookie eater=
+Eat 300 cookies=
+Pineapple farm=
+Plant 100 pineapples=
+
+Easter Egg=
+of healing=
