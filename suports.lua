@@ -49,6 +49,18 @@ if core.get_modpath("hunger_ng") ~= nil then
 		satiates = 10.0,
 	})
 	
+	hunger_ng.add_hunger_data('pixel_farming:sugar', {
+		satiates = 1.0,
+	})
+	
+	hunger_ng.add_hunger_data('pixel_farming:corn', {
+		satiates = 1.0,
+	})
+	
+	hunger_ng.add_hunger_data('pixel_farming:popcorn', {
+		satiates = 4.0,
+	})
+	
 	hunger_ng.add_hunger_data('pixel_farming:vegetables_soup', {
 		satiates = 20.0,
 		returns = "pixel_farming:bowl",
