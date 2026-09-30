@@ -25,7 +25,6 @@ if core.get_modpath("hunger_ng") ~= nil then
 		satiates = 3.0,
 	})
 	
-	
 	-- MELON :
 	hunger_ng.add_hunger_data('pixel_farming:melon_slice', {
 		satiates = 2.0,
@@ -85,7 +84,12 @@ bonemeal:add_crop({
 	{"pixel_farming:melon_", 5, "pixel_farming:seed_melon"},
 	{"pixel_farming:potato_", 5, "pixel_farming:seed_potato"},
 	{"pixel_farming:pumpkin_", 5, "pixel_farming:seed_pumpkin"},
-	{"pixel_farming:sunflower_", 4, "pixel_farming:seed_sunflower"},
 	{"pixel_farming:tomato_", 5, "pixel_farming:seed_tomato"},	
 })
+
+bonemeal:add_deco({
+	{"default:dirt_with_dry_grass", {"default:grass_1", ""},{"pixel_farming:lantana", "pixel_farming:lavender","pixel_farming:foxglove","pixel_farming:sunflower"}},
+	{"default:dirt_with_rainforest_litter", {"default:grass_1", ""},{"pixel_farming:flame_lily"}}
+})
+
 end
